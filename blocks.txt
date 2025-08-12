@@ -1,0 +1,24 @@
+ELEMENTS IN HTML
+<opentag attribute="value>content</closingtag>
+
+Elements in HTML
+ 3 types 
+
+1.block level
+2.inline -line
+3.inline-block-level
+
+1.block line
+ it can take 100% width
+EX:h1 to h6
+   div ,p ,etc...
+
+ 2.inline-level
+inline elements occupies a required space. it doesn't start with new line
+NOTE: inline elements doesn't take any width and height 
+   EX: <a>,<span>,formatting tag
+3.inline-block-level
+inline elements occupies a required space. it doesn't start with new line
+NOTE: inline elements does take any width and height.
+ EX: input, button, image, video, audio
+
